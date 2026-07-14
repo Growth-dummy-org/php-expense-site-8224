@@ -1,0 +1,13 @@
+{
+  "name": "growth-dummy/php-expense-site-8224",
+  "description": "PHP expense web app",
+  "type": "project",
+  "require": {
+    "php": ">=8.1"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "src/"
+    }
+  }
+}
